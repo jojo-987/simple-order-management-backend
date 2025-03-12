@@ -1,0 +1,87 @@
+﻿# **📌 Build & Compile Output (ป้องกันไฟล์ที่ Build ออกมา)**
+bin/
+obj/
+out/
+artifacts/
+
+# **📌 Visual Studio & Rider (ถ้าใช้)**
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.sln.iml
+
+# **📌 Logs & Debugging Files**
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# **📌 Environment & Secrets (ข้อมูลลับ ไม่ควรถูก Push)**
+.env
+.env.local
+.env.development
+.env.production
+secrets.json
+appsettings.Development.json
+appsettings.Production.json
+
+# **📌 ASP.NET Core User Secrets**
+# (ใช้ dotnet user-secrets สำหรับเก็บข้อมูลลับ)
+!secrets/
+
+# **📌 Entity Framework Migrations**
+Migrations/
+
+# **📌 Docker Related Files**
+docker-compose.override.yml
+docker-compose.*.override.yml
+docker-sync.yml
+.dockerignore
+
+# **📌 Node.js Dependencies (ถ้าใช้)**
+node_modules/
+npm-debug.log
+yarn.lock
+package-lock.json
+
+# **📌 NuGet Packages**
+packages/
+.nuget/
+project.lock.json
+*.nuget.props
+*.nuget.targets
+
+# **📌 Resharper & Rider**
+*.DotSettings.user
+*.ReSharper
+_ReSharper*/
+_ReSharper.Caches/
+*.sln.DotSettings
+*.sln.DotSettings.user
+.idea/
+
+# **📌 Other IDE Files**
+*.swp
+*.swo
+*.sln.ide
+
+# **📌 macOS & Linux System Files**
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Visual Studio IntelliSense & Build Cache
+.vscode/
+.vs/
+copilotIndices/
+DesignTimeBuild/
+FileContentIndex/
+.v17/
