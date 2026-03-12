@@ -41,7 +41,6 @@ Migrations/
 docker-compose.override.yml
 docker-compose.*.override.yml
 docker-sync.yml
-.dockerignore
 
 # **📌 Node.js Dependencies (ถ้าใช้)**
 node_modules/
