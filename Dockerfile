@@ -22,7 +22,7 @@ RUN dotnet publish -c Release -o /app/publish
 
 FROM base 
 
-WORKDIR /app/publish
+WORKDIR /app
 
 COPY --from=publish /app/publish .
 
